@@ -1,0 +1,29 @@
+== [HEAD] fm-send.sh agy-task 'lab check: reply OK' ==
+  fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/6p/ssg55xbx6h51ch6jl7rb4ph80000gn/T/fm-lab.VVYjvW/sendhome-HEAD
+  ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ●  WATCHER DOWN - SUPERVISION IS OFF
+  ●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+  ●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+  ●  This is a supervision warning only; the requested message WILL still be sent.
+  ●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+  ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  exit=0
+  inbox records: 001.msg handled 
+  keystrokes fm-send attempted toward the agy pane:
+    INTERCEPTED tmux send-keys -t lab:agy -l : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'agy-task.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+    INTERCEPTED tmux send-keys -t lab:agy Enter
+
+== [BASE] fm-send.sh agy-task 'lab check: reply OK' ==
+  fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/6p/ssg55xbx6h51ch6jl7rb4ph80000gn/T/fm-lab.VVYjvW/sendhome-BASE
+  ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ●  WATCHER DOWN - SUPERVISION IS OFF
+  ●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+  ●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+  ●  This is a supervision warning only; the requested message WILL still be sent.
+  ●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+  ●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  exit=0
+  inbox records: 001.msg handled 
+  keystrokes fm-send attempted toward the agy pane:
+    INTERCEPTED tmux send-keys -t lab:agy -l : Firstmate instruction waiting: list "$FM_TASK_INBOX"/*.msg in your 'agy-task.inbox' steering inbox, read and act on each in numeric order, then mv each into its handled/.
+    INTERCEPTED tmux send-keys -t lab:agy Enter

@@ -1,0 +1,25 @@
+== real agy pane (lab:agy) ==
+agy --version: 1.5.20
+pane_current_command: antigravity
+pid=97523 comm=/opt/homebrew/Caskroom/antigravity-cli/1.5.20,6722198040346624/antigravity
+args=/opt/homebrew/Caskroom/antigravity-cli/1.5.20,6722198040346624/antigravity
+
+== [HEAD] tmux liveness (fm_backend_tmux_agent_state) ==
+  lab:agy       -> alive
+  lab:helper    -> ambiguous
+  lab:pathcomp  -> ambiguous
+  lab:shell     -> dead
+== [HEAD] fm-harness.sh ancestry 97523 (real antigravity pid) ==
+  -> 'comm agy'
+== [HEAD] session-lock fm_harness_process_matches on real ps comm/args ==
+  -> match
+
+== [BASE] tmux liveness (fm_backend_tmux_agent_state) ==
+  lab:agy       -> ambiguous
+  lab:helper    -> ambiguous
+  lab:pathcomp  -> ambiguous
+  lab:shell     -> dead
+== [BASE] fm-harness.sh ancestry 97523 (real antigravity pid) ==
+  -> ''
+== [BASE] session-lock fm_harness_process_matches on real ps comm/args ==
+  -> no match
